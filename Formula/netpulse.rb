@@ -3,8 +3,8 @@ class Netpulse < Formula
 
   desc "Lightweight, colorful terminal dashboard for internet connection quality"
   homepage "https://github.com/LunaticKrave/netpulse"
-  url "https://github.com/LunaticKrave/netpulse/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "e70f2763c06fe7ad1212aa546b06889b9c5957d2e0a5c0378884d03c81007aa4"
+  url "https://github.com/LunaticKrave/netpulse/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "55a78288414bd35b2de9bdeea06651d887278ae0b91b98a3de8f5366575d21e4"
   license "MIT"
 
   depends_on "python@3.13"
